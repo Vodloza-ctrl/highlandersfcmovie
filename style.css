@@ -486,3 +486,35 @@ body.lb-lock{overflow:hidden;}
 .gate-row{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 28px;}
 .rates-body[hidden]{display:none;}
 .rates-body{margin-top:8px;}
+
+/* ---------- SPONSORS & PARTNERS ---------- */
+.sponsors{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sponsors .head{text-align:center;margin-bottom:56px;}
+.sponsors .head .section-title{margin-left:auto;margin-right:auto;margin-bottom:12px;}
+.sponsors .head .lede{margin:0 auto;}
+.sponsor-feature{display:flex;align-items:center;justify-content:center;gap:56px;padding:48px 56px;margin-bottom:24px;background:var(--gold-soft);border-color:#e6d9b4;}
+.sponsor-feature:hover{transform:none;}
+.sponsor-feature .logo-box{flex:0 0 260px;display:flex;align-items:center;justify-content:center;}
+.sponsor-feature img{max-height:170px;width:auto;max-width:100%;object-fit:contain;}
+.sponsor-feature .meta{max-width:420px;}
+.sponsor-feature .label{color:var(--gold);display:block;margin-bottom:10px;}
+.sponsor-feature h3{font-size:1.7rem;margin-bottom:8px;}
+.sponsor-feature p{color:var(--ink-soft);font-size:0.98rem;}
+.sponsor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.sponsor-card{padding:32px 24px 28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;}
+.sponsor-card .logo-box{height:96px;width:100%;display:flex;align-items:center;justify-content:center;}
+.sponsor-card img{max-height:96px;max-width:100%;width:auto;object-fit:contain;}
+.sponsor-card h3{font-size:1.02rem;margin-bottom:6px;}
+.sponsor-card .label{color:var(--accent);line-height:1.5;display:block;}
+.sponsors .closing{text-align:center;margin-top:52px;}
+.sponsors .closing p{color:var(--ink-soft);font-size:1.02rem;margin-bottom:4px;}
+.sponsors .closing a{color:var(--accent);font-weight:600;}
+.sponsors .closing a:hover{text-decoration:underline;}
+.sponsors.compact{padding:84px 0;}
+.sponsors.compact .head{margin-bottom:40px;}
+@media (max-width:980px){ .sponsor-grid{grid-template-columns:1fr 1fr;} }
+@media (max-width:780px){
+  .sponsor-feature{flex-direction:column;gap:24px;padding:36px 24px;text-align:center;}
+  .sponsor-feature .logo-box{flex:0 0 auto;}
+}
+@media (max-width:520px){ .sponsor-grid{grid-template-columns:1fr;} }
